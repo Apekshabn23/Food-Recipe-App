@@ -1,56 +1,92 @@
-Food Recipe App
-Food Recipe App is a native Android application that helps users browse recipes, filter them by category, view complete cooking instructions, and save preferred recipes to a favourites list. The app presents each recipe with an image, estimated cooking time, difficulty level, ingredients, and step-by-step directions.
+# Food Recipe App
+A native Android application that allows users to explore different food recipes, filter them by category, view complete cooking instructions, and save their favourite recipes.
 
-Features
+## About the Project
+The Food Recipe App provides a simple and user-friendly way to discover recipes. Each recipe contains an image, cooking time, difficulty level, ingredients, and step-by-step preparation instructions.
 
-Browse a collection of food recipes
-Filter recipes by category
-View recipe images and titles
-Check cooking time and difficulty level
-Read ingredients and step-by-step cooking instructions
-Add recipes to the favourites list
-Navigate between Home, Favourites, and Recommendations
-Clean interface with RecyclerView-based recipe and category lists
-Recipe Categories - Soups,Main dishes,Fast food,Pastry,Biscuits,Cakes,Pizza,Other
+## Features
+- Browse different food recipes
+- Filter recipes by category
+- View recipe images and titles
+- Check cooking time and difficulty
+- View required ingredients
+- Read step-by-step cooking instructions
+- Add recipes to favourites
+- View saved favourite recipes
+- Navigate between Home, Favourites, and Recommendations
+- Clean and responsive Android interface
 
-Technologies Used-Java,Android Studio,Android SDK,XML layouts,Gradle,AndroidX AppCompat,RecyclerView,ConstraintLayout,Material Design components
+##  Recipe Categories
+- Soups
+- Main Dishes
+- Fast Food
+- Pastry
+- Biscuits
+- Cakes
+- Pizza
+- Other
+  
+## Technologies Used
 
-Requirements
-Android Studio
-Java Development Kit (JDK) 8 or later
-Android SDK 32
-Android device or emulator running Android 5.0 (API 21) or later
+- Java
+- Android Studio
+- Android SDK
+- XML
+- Gradle
+- AndroidX AppCompat
+- RecyclerView
+- ConstraintLayout
+- Material Design Components
 
-Project Structure
+## Requirements
 
+Before running the project, make sure you have:
+- Android Studio
+- JDK 8 or later
+- Android SDK 32
+- Android device or emulator
+- Minimum Android version: Android 5.0 (API 21)
+
+## Project Structure
+
+```text
 Food Recipe app/
 ├── app/
 │   ├── src/main/
 │   │   ├── java/com/example/mainproject/
-│   │   │   ├── adapter/       # RecyclerView adapters
-│   │   │   ├── model/         # Recipe, category, and favourite models
-│   │   │   └── *.java         # Application activities
+│   │   │   ├── adapter/
+│   │   │   ├── model/
+│   │   │   └── Activities
 │   │   ├── res/
-│   │   │   ├── drawable/      # Recipe images and icons
-│   │   │   ├── layout/        # XML screen layouts
-│   │   │   └── values/        # Colours, strings, fonts, and themes
+│   │   │   ├── drawable/
+│   │   │   ├── layout/
+│   │   │   └── values/
 │   │   └── AndroidManifest.xml
 │   └── build.gradle
 ├── build.gradle
 ├── settings.gradle
 └── gradle.properties
+```
 
-Main Screens
-Home: Displays recipe categories and available recipes.
-Recipe Details: Shows the selected recipe's image, cooking time, difficulty, ingredients, and instructions.
-Favourites: Displays recipes added by the user.
-Recommendations: Provides food-related recommendations and information.
+## Main Screens
+### Home - **Displays the available recipe categories and food recipes.**
+### Recipe Details
+Displays:
+- Recipe image
+- Recipe name
+- Cooking time
+- Difficulty level
+- Ingredients
+- Preparation instructions
 
-
-Future Improvements
-Add recipe search
-Store favourites permanently using Room or SQLite
-Add user login and profile support
-Load recipes from an online API or database
-Allow users to add and share their own recipes
-Add nutritional information and dietary filters
+### Favourites - **Displays recipes that the user has added to their favourites list.**
+### Recommendations - **Provides food-related recommendations and useful information.**
+## Future Improvements
+- Add recipe search functionality
+- Store favourites permanently using Room or SQLite
+- Add user registration and login
+- Load recipes from an online API
+- Allow users to add their own recipes
+- Add nutritional information
+- Add vegetarian and dietary filters
+- Add recipe sharing functionality
